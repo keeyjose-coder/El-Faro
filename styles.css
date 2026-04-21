@@ -1,0 +1,129 @@
+/* Estilos generales del sitio */
+body {
+    font-family: 'Arial', sans-serif;  /* Fuente segura para todos los navegadores */
+    background-color: #f5f5f5; /* Color de fondo del sitio */
+    margin: 20px; /* Espaciado general */
+}
+/* Título principal */
+h1 {
+    color: darkblue; /* Color del título principal */
+}
+/* Subtítulos */
+h2 {
+    color: #333; /* Color más suave para subtítulos */
+}
+/* Fecha y hora del sitio */
+#fecha-hora {
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+/* Estilo de tablas */
+table {
+    width: 100%; /* Ocupa todo el ancho */
+    border-collapse: collapse; /* Elimina espacios entre bordes */
+    background-color: white; /* Fondo blanco */
+}
+/* Encabezados de tabla */
+th {
+    background-color: #333; /* Fondo oscuro */
+    color: white; /* Texto blanco */
+}
+/* Celdas de tabla */
+td, th {
+    padding: 10px; /* Espaciado interno */
+    border: 1px solid #ccc; /* Bordes suaves */
+}
+/* Menú de navegación */
+nav ul {
+    list-style: none; /* Quita los puntos de la lista */
+}
+/* Ítems del menú */
+nav ul li {
+    display: inline;  /* Muestra en línea (horizontal) */
+    margin-right: 15px; /* Espacio entre elementos */
+}
+/* Links del menú */
+nav ul li a {
+    text-decoration: none; /* Quita subrayado */
+    color: blue; /* Color del link */
+}
+.contenedor-noticias {
+    margin-top: 20px;
+}
+
+.noticia {
+    width: 100%;
+}
+/* Formulario para agregar artículos */
+.formulario-articulo {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.formulario-articulo input {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.formulario-articulo button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+/* Efecto al pasar el mouse sobre cada bloque */
+.noticia {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.noticia:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+/* Footer del sitio */
+footer {
+    background-color: #c9d2d0; /* Color de fondo */
+    color: #31231e; /* Color del texto */
+    text-align: center; /* Centrado */
+    padding: 15px;
+    margin-top: 20px;
+}
+/* Links normales */
+a {
+    text-decoration: underline;
+}
+
+/* Links al pasar el mouse */
+a:hover {
+    font-weight: bold;
+    text-decoration: none;
+}
+/* Diseño responsivo para pantallas pequeñas */
+@media screen and (max-width: 600px) {
+
+    /* Menú en vertical */
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+/* Noticias en una sola columna */
+    .contenedor-noticias {
+        flex-direction: column;
+    }
+
+    .noticia {
+        width: 100%;
+    }
+/* Ajuste de tabla */
+    table {
+        font-size: 14px;
+    }
+ /* Multimedia adaptable */
+    video, audio {
+        width: 100%;
+    }
+}
